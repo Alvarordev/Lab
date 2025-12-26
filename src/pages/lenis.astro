@@ -1,0 +1,115 @@
+---
+import TextSwipe from "../components/TextSwipe.astro";
+import Layout from "../layouts/Layout.astro";
+---
+
+<Layout>
+  <header class="absolute top-0 z-50 w-full px-6">
+    <div class="text-white flex w-full justify-between mt-6 items-center">
+      <h1 class="text-6xl font-semibold tracking-tighter">RGB Studio</h1>
+
+      <ul class="flex text-sm gap-4 font-semibold items-center uppercase">
+        <li>
+          <TextSwipe class="tracking-tighter leading-[0.85]" class2="text-red-500" duration="300">
+            <Fragment slot="text1">Proyectos</Fragment>
+          </TextSwipe>
+        </li>
+        <li>
+          <TextSwipe class="tracking-tighter leading-[0.85]" class2="text-green-500" duration="300">
+            <Fragment slot="text1">Nosotros</Fragment>
+          </TextSwipe>
+        </li>
+        <li>
+          <TextSwipe class="tracking-tighter leading-[0.85]" class2="text-blue-500" duration="300">
+            <Fragment slot="text1">Contacto</Fragment>
+          </TextSwipe>
+        </li>
+        <li>
+          <TextSwipe class="tracking-tighter leading-[0.85]" duration="300">
+            <Fragment slot="text1">Galeria</Fragment>
+          </TextSwipe>
+        </li>
+      </ul>
+
+      <button class="group bg-zinc-950 h-12 px-6 rounded-full cursor-pointer">
+        <TextSwipe
+          class="font-semibold tracking-tighter leading-[0.85] text-sm"
+          duration="300"
+        >
+          <Fragment slot="text1">GET IN TOUCH</Fragment>
+        </TextSwipe>
+      </button>
+    </div>
+  </header>
+
+  <main class="relative w-full">
+    <section
+      id="hero-section"
+      class="sticky top-0 h-screen w-full flex flex-col overflow-hidden bg-zinc-950 text-white px-6 z-0"
+    >
+      <p
+        class="flex items-end z-10 h-full mb-8 text-3xl text-wrap max-w-xl font-semibold"
+      >
+        The OH Architecture style is defined by strong, solid forms with subtle
+        elegance, natural balance and enduring appeal
+      </p>
+
+      <img
+        src="/src/assets/background.jpg"
+        alt="background image"
+        class="absolute top-0 left-0 w-full h-full object-cover scale-110"
+      />
+      <div id="hero-overlay" class="absolute inset-0 bg-black opacity-40 z-5"></div>
+    </section>
+
+    <section class="relative h-screen w-full bg-white z-10 flex items-center justify-center">
+        <h2 class="text-9xl font-black tracking-tighter text-zinc-950">NEXT CHAPTER</h2>
+    </section>
+
+    <section class="relative h-screen w-full bg-zinc-100 z-10 flex items-center justify-center">
+        <p class="text-zinc-400">Scroll more...</p>
+    </section>
+  </main>
+</Layout>
+
+<script>
+  import Lenis from 'lenis';
+  import { gsap } from 'gsap';
+  import { ScrollTrigger } from 'gsap/ScrollTrigger';
+
+  gsap.registerPlugin(ScrollTrigger);
+
+  const lenis = new Lenis();
+
+  lenis.on('scroll', ScrollTrigger.update);
+
+  gsap.ticker.add((time) => {
+    lenis.raf(time * 1000);
+  });
+
+  gsap.ticker.lagSmoothing(0);
+
+  // Opacity animation
+  gsap.to("#hero-overlay", {
+    opacity: 0.9,
+    ease: "none",
+    scrollTrigger: {
+      trigger: "section.bg-white",
+      start: "top bottom",
+      end: "top top",
+      scrub: true,
+    }
+  });
+
+  // Optional: Parallax effect for the image
+  gsap.to("section img", {
+    y: -100,
+    ease: "none",
+    scrollTrigger: {
+      trigger: "section.bg-white",
+      start: "top bottom",
+      end: "top top",
+      scrub: true,
+    }
+  });
+</script>

@@ -1,9 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 128 128">
-    <path d="M50.4 78.5a75.1 75.1 0 0 0-28.5 6.9l24.2-65.7c.7-2 1.9-3.2 3.4-3.2h29c1.5 0 2.7 1.2 3.4 3.2l24.2 65.7s-11.6-7-28.5-7L67 45.5c-.4-1.7-1.6-2.8-2.9-2.8-1.3 0-2.5 1.1-2.9 2.7L50.4 78.5Zm-1.1 28.2Zm-4.2-20.2c-2 6.6-.6 15.8 4.2 20.2a17.5 17.5 0 0 1 .2-.7 5.5 5.5 0 0 1 5.7-4.5c2.8.1 4.3 1.5 4.7 4.7.2 1.1.2 2.3.2 3.5v.4c0 2.7.7 5.2 2.2 7.4a13 13 0 0 0 5.7 4.9v-.3l-.2-.3c-1.8-5.6-.5-9.5 4.4-12.8l1.5-1a73 73 0 0 0 3.2-2.2 16 16 0 0 0 6.8-11.4c.3-2 .1-4-.6-6l-.8.6-1.6 1a37 37 0 0 1-22.4 2.7c-5-.7-9.7-2-13.2-6.2Z" />
-    <style>
-        path { fill: #000; }
-        @media (prefers-color-scheme: dark) {
-            path { fill: #FFF; }
-        }
-    </style>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 722 722" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;">
+    <g id="Artboard1" transform="matrix(1,0,0,1,-151.448505,-151.448505)">
+        <rect x="151.449" y="151.449" width="721.103" height="721.103" style="fill:none;"/>
+        <clipPath id="_clip1">
+            <rect x="151.449" y="151.449" width="721.103" height="721.103"/>
+        </clipPath>
+        <g clip-path="url(#_clip1)">
+            <g transform="matrix(1,0,0,1,0.448505,0.448505)">
+                <g transform="matrix(0.704202,0,0,0.704202,151.448505,151.448505)">
+                    <rect x="0" y="0" width="1024" height="1024" style="fill:#5061d7;stroke:#000;stroke-width:2.42px;"/>
+                </g>
+                <g transform="matrix(0.963567,0,0,0.977217,26.844219,10.849612)">
+                    <path d="M557.606,367.848C636.881,391.272 694.968,464.687 694.968,551.512C694.968,657.186 609.174,742.98 503.5,742.98C397.826,742.98 312.032,657.186 312.032,551.512C312.032,464.382 369.69,391.001 449.394,367.848" style="fill:none;stroke:#000;stroke-width:34.46px;"/>
+                </g>
+                <path d="M564.134,370.317L564.298,293.913" style="fill:none;stroke:#000;stroke-width:33.44px;"/>
+                <path d="M459.866,370.317L459.775,293.913" style="fill:none;stroke:#000;stroke-width:33.44px;"/>
+                <path d="M442.836,293.913L582.585,293.913" style="fill:none;stroke:#000;stroke-width:38px;"/>
+                <g transform="matrix(0.868822,0,0,0.868822,67.693423,70.608692)">
+                    <path d="M356.06,506.493C320.141,619.637 417.702,713.946 512.71,713.456C607.557,712.966 706.349,621.263 667.174,500.959C625.346,552.838 547.386,534.36 479.03,496.1C479.03,496.1 416.765,468.239 356.06,506.493Z" style="stroke:#000;stroke-width:1.96px;"/>
+                </g>
+            </g>
+        </g>
+    </g>
 </svg>

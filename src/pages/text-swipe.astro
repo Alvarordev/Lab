@@ -1,0 +1,35 @@
+---
+import Layout from "../layouts/Layout.astro";
+import TextSwipeComponent from "../components/TextSwipe.astro";
+---
+
+<Layout>
+  <main
+    class="h-screen w-full flex flex-col justify-center items-center bg-zinc-950 text-white gap-12"
+  >
+    <TextSwipeComponent
+      class="text-9xl font-black uppercase tracking-tighter leading-[0.85]"
+      class2="text-red-500"
+      duration="200"
+    >
+      <Fragment slot="text1">Hover me!</Fragment>
+    </TextSwipeComponent>
+
+    <TextSwipeComponent
+      class="text-9xl font-black uppercase tracking-tighter leading-[0.85] italic"
+      class2="text-blue-500"
+      duration="600"
+    >
+      <Fragment slot="text1">Inertia</Fragment>
+    </TextSwipeComponent>
+
+    <TextSwipeComponent
+      class="text-9xl font-black uppercase tracking-tighter leading-[0.85]"
+      class1="justify-self-end"
+      duration="300"
+    >
+      <Fragment slot="text1">2024</Fragment>
+      <Fragment slot="text2">VIEW PROJECT</Fragment>
+    </TextSwipeComponent>
+  </main>
+</Layout>
